@@ -1,0 +1,143 @@
+body{
+margin:0;
+font-family:system-ui, sans-serif;
+}
+
+/* =========================
+   PANEL FULLSCREEN
+========================= */
+
+.panel{
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+position:relative;
+overflow:hidden;
+padding:40px;
+}
+
+/* 👉 meses largos (diciembre/enero) */
+.panel.tall{
+min-height:180vh; /* más espacio vertical */
+}
+
+
+/* =========================
+   HERO
+========================= */
+
+.hero{
+background:#0f0f14;
+flex-direction:column;
+}
+
+.title{
+font-size:72px;
+font-weight:bold;
+}
+
+.subtitle{
+opacity:.7;
+margin-top:10px;
+}
+
+
+/* =========================
+   POEMA
+========================= */
+
+.poem{
+font-size:32px;
+max-width:900px;
+line-height:1.6;
+}
+
+
+/* =========================
+   COLLAGE
+   (ahora caben 16 fotos)
+========================= */
+
+.collage{
+position:absolute;
+width:100%;
+height:100%;
+display:grid;
+grid-template-columns:repeat(4,1fr);
+grid-template-rows:repeat(4,1fr);
+gap:8px;
+z-index:-1;
+}
+
+.collage img,
+.collage video{
+width:100%;
+height:100%;
+object-fit:cover;
+filter:brightness(.55);
+border-radius:12px;
+pointer-events:none;
+}
+
+
+/* =========================
+   TEXTOS
+========================= */
+
+.monthTitle{
+position:absolute;
+top:10%;
+font-size:48px;
+font-weight:bold;
+letter-spacing:3px;
+}
+
+.caption{
+position:absolute;
+bottom:15%;
+font-size:26px;
+padding:18px 28px;
+background:rgba(0,0,0,.35);
+backdrop-filter:blur(10px);
+border-radius:18px;
+max-width:70%;
+line-height:1.6;
+}
+
+
+/* =========================
+   FLECHAS
+========================= */
+
+.arrow{
+position:absolute;
+top:50%;
+transform:translateY(-50%);
+font-size:60px;
+background:none;
+border:none;
+color:white;
+cursor:pointer;
+opacity:.6;
+transition:.3s;
+}
+
+.arrow:hover{
+opacity:1;
+scale:1.2;
+}
+
+.left{ left:30px; }
+.right{ right:30px; }
+
+
+/* =========================
+   FINAL
+========================= */
+
+.final{
+background:#ff7aa2;
+font-size:40px;
+}

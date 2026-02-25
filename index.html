@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<title>Nuestra Historia ❤️</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+<script src="https://unpkg.com/typewriter-effect@latest/dist/core.js"></script>
+
+<link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body class="bg-black text-white overflow-x-hidden">
+
+<audio id="bgMusic" loop>
+    <source src="audio/romantica.mp3" type="audio/mpeg">
+</audio>
+
+<div id="container">
+
+<!-- HERO -->
+<section class="panel hero">
+    <h1 class="title">Abrill ❤️</h1>
+    <p class="subtitle">Una historia que quiero contarte</p>
+</section>
+
+
+<!-- COLLAGE MENSUAL -->
+<section class="panel memory">
+
+    <div class="collage" id="collage"></div>
+
+    <div class="monthTitle" id="monthTitle"></div>
+    <div class="caption" id="memoryText"></div>
+
+    <button class="arrow left" id="prev">‹</button>
+    <button class="arrow right" id="next">›</button>
+
+</section>
+
+
+
+
+<!-- POEMA 1 -->
+<section class="panel poem poema-section"
+data-text="Tu risa rompió el silencio de mi mundo... y desde entonces todo suena a hogar.">
+</section>
+
+
+<!-- POEMA 2 -->
+<section class="panel poem poema-section"
+data-text="No huyo cuando tiemblo, me quedo... porque contigo aprendí que amar también es valentía.">
+</section>
+
+
+<!-- FINAL -->
+<section class="panel final">
+    <h2>Gracias por existir ✨</h2>
+</section>
+
+</div>
+
+<script src="js/main.js"></script>
+<script src="js/typewriter.js"></script>
+<script src="js/memoryCarousel.js"></script>
+<script src="js/musicManager.js"></script>
+
+</body>
+</html>
